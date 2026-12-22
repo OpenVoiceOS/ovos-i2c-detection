@@ -44,14 +44,8 @@ jobs:
         run: |
           pip install .
       - name: Import the installed package
-        # `pip install .` succeeding says nothing about the wheel importing.
-        # `ovos_utils` was imported by __init__.py and declared nowhere, and
-        # this job stayed green through it for as long as it existed, because
-        # it never imported what it installed.
-        #
-        # The `cd` is load-bearing: from the checkout root the source tree
-        # satisfies `import ovos_i2c_detection` whether or not the package is
-        # installed, so the check would pass on an uninstalled package.
+        # The `cd` is needed: from the checkout root the source tree satisfies
+        # `import ovos_i2c_detection` even when the package is not installed.
         run: |
           cd "$RUNNER_TEMP"
           python -c "import ovos_i2c_detection; print(ovos_i2c_detection.__file__)"

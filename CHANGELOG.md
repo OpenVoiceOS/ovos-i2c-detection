@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.7a2](https://github.com/OpenVoiceOS/ovos-i2c-detection/tree/0.0.7a2) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-i2c-detection/compare/0.0.7a1...0.0.7a2)
+
+**Merged pull requests:**
+
+- chore\(ci\): drop the broken Dependabot config [\#27](https://github.com/OpenVoiceOS/ovos-i2c-detection/pull/27) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.7a1](https://github.com/OpenVoiceOS/ovos-i2c-detection/tree/0.0.7a1) (2026-12-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-i2c-detection/compare/0.0.6a7...0.0.7a1)

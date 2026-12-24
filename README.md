@@ -55,7 +55,6 @@ These projects import this library:
 
 - [ovos-PHAL-plugin-mk1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-mk1): Mark 1 enclosure plugin
 - [ovos-PHAL-plugin-dotstar](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-dotstar): DotStar LED plugin
-- [ovos-PHAL-plugin-mk2-v6-fan-control](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-mk2-v6-fan-control): fan control for the Mark 2 v6
 - [ovos-skill-mark1-ctrl](https://github.com/OpenVoiceOS/ovos-skill-mark1-ctrl): Mark 1 control skill
 
 [ovos-i2csound](https://github.com/OpenVoiceOS/ovos-i2csound) is a related boot script. It detects the sound card and configures ALSA for it.

@@ -67,7 +67,13 @@ To see what a probe sees, run the command as the same user. This example is for 
 i2cdetect -y -a 1 0x1a 0x1a
 ```
 
-`is_mark_1()` also returns `False` when it cannot open `/dev/ttyAMA0`. With the Mark 1 kernel driver, the driver owns the serial port.
+`is_mark_1()` also returns `False` when it cannot open `/dev/ttyAMA0`. With the Mark 1 kernel driver, the driver owns the serial port and `/dev/ttyAMA0` does not exist. The example above then prints `WM8960 board` for a Mark 1.
+
+To identify a Mark 1 with this driver, look for the faceplate device in the driver directory. This command prints a path when the driver holds that device:
+
+```bash
+ls -d /sys/bus/serial/drivers/mark1-faceplate/serial*-0
+```
 
 ## The card name from ovos-i2csound
 

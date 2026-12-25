@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.7a3](https://github.com/OpenVoiceOS/ovos-i2c-detection/tree/0.0.7a3) (2026-12-25)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-i2c-detection/compare/0.0.7a2...0.0.7a3)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#37](https://github.com/OpenVoiceOS/ovos-i2c-detection/pull/37) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.7a2](https://github.com/OpenVoiceOS/ovos-i2c-detection/tree/0.0.7a2) (2026-12-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-i2c-detection/compare/0.0.7a1...0.0.7a2)
